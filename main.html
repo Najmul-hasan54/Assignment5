@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Issues Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2>GitHub Issues Tracker</h2>
+
+<div class="search-box">
+<input id="searchInput" type="text" placeholder="Search issues...">
+<button onclick="searchIssue()">Search</button>
+</div>
+
+</nav>
+
+<div class="container">
+
+<div class="tabs">
+
+<button id="allBtn" class="active" onclick="loadIssues()">All</button>
+<button id="openBtn" onclick="loadOpen()">Open</button>
+<button id="closedBtn" onclick="loadClosed()">Closed</button>
+
+</div>
+
+<div class="summary">
+
+<div>
+<h2 id="issueCount">0 Issues</h2>
+<p>Track and manage your project issues</p>
+</div>
+
+<div class="status">
+<span class="dot green"></span> Open
+<span class="dot purple"></span> Closed
+</div>
+
+</div>
+
+<div id="issuesContainer" class="grid"></div>
+
+</div>
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalDesc"></p>
+
+<p><b>Author:</b> <span id="modalAuthor"></span></p>
+
+<p><b>Priority:</b> <span id="modalPriority"></span></p>
+
+<button onclick="closeModal()">Close</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
